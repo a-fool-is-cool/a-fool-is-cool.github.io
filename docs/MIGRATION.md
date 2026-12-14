@@ -1,7 +1,7 @@
 # Migration tracker: old Hugo site to the new site
 
 Status: **done** = content now lives in ``; **next** = planned, not yet moved; **keep** = stays in the root as-is; **drop** = not migrated; **check** = needs a look.
-**Cutover done (2026-12-12):** the contents of `` now live at the repo root, so `index.html` is the landing page. Old Hugo files were deleted; a full backup is at `..\malaydhamelia.github.io-backup-2026-12-12.zip` (outside the repo). Paths below are relative to the repo root; "new" paths are the final locations.
+**Cutover done (2026-12-12):** the contents of `` now live at the repo root, so `index.html` is the landing page. Old Hugo files were deleted; a full backup is at `..\a-fool-is-cool.github.io-backup-2026-12-12.zip` (outside the repo). Paths below are relative to the repo root; "new" paths are the final locations.
 
 ## Content
 
@@ -28,7 +28,7 @@ Status: **done** = content now lives in ``; **next** = planned, not yet moved; *
 | 19 | `post/2015-07-23-r-rmarkdown_files/` | none | **drop** | Figure for a demo post. |
 | 20 | `work/`, `publications/auto*`, `play/auto*`, `work/auto*` | none | **drop** | Lorem Ipsum stubs. |
 | 21 | `page/about` ("About This Site") | none | **check** | Not read yet; may belong in `content/about/website.md`. |
-| 22 | `MalayResume.pdf` | none | **later** | Removed for now at your request. The original stays in the root. |
+| 22 | Old resume PDF | none | **deleted** | Removed at your request. |
 | 23 | `index.html` (old landing) | `index.html` | **done** | Replaced by the new landing page at cutover. |
 
 Image paths in migrated Markdown are written `../../assets/img/...` because the site resolves them relative to the `.md` file.
@@ -48,7 +48,7 @@ Image paths in migrated Markdown are written `../../assets/img/...` because the 
 | `inlacs/`, `depository_/`, `repository_/`, `temp_inlacs/`, `LDR/`, `annual-online-roast/`, `colophon/`, `workspace/` | **keep** | Standalone pages; the new project pages link to some of them with root-relative paths. |
 | `play/` (the original pages) | **keep for now** | Needed for the interactive pieces. Decide at cutover. |
 | `tags/`, `categories/`, `page/`, `index.xml`, `sitemap.xml` | **deleted** | Hugo-generated. |
-| `busy.json`, `scripts/update-busy.mjs`, `.github/workflows/update-busy.yml` | **keep** | Live calendar automation. The placeholder copies that were in `new/calendar/` were dropped; `calendar/index.html` reads the root `/busy.json`. |
+| `calendar/`, `calendar.html`, `busy.json`, `scripts/update-busy.mjs`, `.github/workflows/update-busy.yml` | **deleted** | Calendar removed at your request. |
 
 ## Open items
 

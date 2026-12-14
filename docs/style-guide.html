@@ -70,7 +70,7 @@ An older thought. Hover {this|a tooltip} for details.</code></pre>
 <h3>Tooltips</h3>
 <p>Two ways, both plain text only (no links or formatting inside the tip). In Markdown write <code>{word|explanation}</code>. In HTML add <code>data-tip="explanation"</code> to any element. Tips open on hover and keyboard focus, and on tap on touch screens; <code>Esc</code> closes them. A literal <code>{a|b}</code> inside a code span or code block stays as typed.</p>
 <h3>Edit the about page</h3>
-<p>The about page has four tabs: about, about website, now, bookmarks. <code>content/about/now.md</code> is plain Markdown. <code>content/about/website.md</code> is the colophon text; below it sits the font settings panel (next section). The about texts are <code>original.md</code>, <code>rulebook.md</code>, <code>manual.md</code> and <code>fable.md</code> in <code>content/about/</code>. One is shown at random. To add another, create the file and add its name to <code>data-about="..."</code> in <code>about.html</code>. The email line is in <code>about.html</code>.</p>
+<p>The about page has four tabs: about, about website, now, bookmarks. <code>content/about/now.md</code> is plain Markdown. <code>content/about/website.md</code> is the colophon text; below it sits the font settings panel (next section). The about texts are <code>original.md</code>, <code>rulebook.md</code>, <code>manual.md</code> and <code>fable.md</code> in <code>content/about/</code>. One is shown at random. To add another, create the file and add its name to <code>data-about="..."</code> in <code>about.html</code>.</p>
 <p>Bookmarks live in <code>content/about/bookmarks.md</code>. Each entry is a <code>###</code> heading with four parts separated by <code>|</code>, then a blurb. Clicking a row opens the blurb to the right, or under the row on screens 700px and narrower.</p>
 <pre><code>### who | what | when | where
 
@@ -94,7 +94,6 @@ About 300 words on the course.</code></pre>
   <tr><td><code>mu.html</code></td><td>Microblog, read from <code>content/microblog.md</code></td></tr>
   <tr><td><code>about.html</code></td><td>Four tabs: about (random text, &quot;know more&quot;, link to elsewhere), about website (colophon and font settings), now, bookmarks</td></tr>
   <tr><td><code>work.html</code></td><td>Preamble and five tabs</td></tr>
-  <tr><td><code>calendar/index.html</code></td><td>Public busy-ness calendar (not linked from the title grid)</td></tr>
   <tr><td><code>post.html</code></td><td>Template for every post</td></tr>
   <tr><td><code>project.html</code></td><td>Template for every project</td></tr>
   <tr><td><code>assets/css/style.css</code></td><td>All styling</td></tr>
@@ -160,7 +159,7 @@ tags: paper, hci
   &lt;/div&gt;
   &lt;script src="assets/js/site.js"&gt;&lt;/script&gt;
 &lt;/body&gt;</code></pre>
-<p>On section pages (about, work, μ, readings, calendar) the page title itself is the navigation: it reads <code>home / about</code>, where "home /" is dim grey and links to the landing page. A post or project keeps its own title and has a small <code>home / readings</code> (or <code>home / work</code>) line above it, in <code>&lt;header class="site-top"&gt;&lt;nav class="crumb"&gt;</code>; the section name links to its listing. Both follow the visitor's heading font. Add <code>aria-label</code> where the visible word (such as μ) differs from the accessible name.</p>
+<p>On section pages (about, work, μ, readings) the page title itself is the navigation: it reads <code>home / about</code>, where "home /" is dim grey and links to the landing page. A post or project keeps its own title and has a small <code>home / readings</code> (or <code>home / work</code>) line above it, in <code>&lt;header class="site-top"&gt;&lt;nav class="crumb"&gt;</code>; the section name links to its listing. Both follow the visitor's heading font. Add <code>aria-label</code> where the visible word (such as μ) differs from the accessible name.</p>
 
 <h3>Landing page</h3>
 <figure><img src="img/landing.png" alt="Four titles filling the screen"><figcaption>Cut differently on every load; this is one possible result.</figcaption></figure>
@@ -215,16 +214,6 @@ tags: paper, hci
 &lt;img class="hero" data-hero alt="" hidden&gt;
 &lt;div class="prose" data-markdown="content/projects"&gt;&lt;/div&gt;</code></pre>
 
-<h3>Calendar</h3>
-<figure><img src="img/calendar.png" alt="Calendar page"><figcaption>Counts come from busy.json at the root of the published site.</figcaption></figure>
-<pre><code>&lt;div class="calendar"&gt;
-  &lt;span class="weekday"&gt;Sun&lt;/span&gt; ... seven of these
-  &lt;span class="day day--outside"&gt;&lt;/span&gt;
-  &lt;button class="day heat-2 day--today"&gt;
-    &lt;span&gt;7&lt;/span&gt;&lt;span class="day-count"&gt;2&lt;/span&gt;
-  &lt;/button&gt;
-&lt;/div&gt;</code></pre>
-
 <h2>5. Class reference</h2>
 <h3>Grid and layout</h3>
 <table>
@@ -247,7 +236,7 @@ tags: paper, hci
   <tr><td><code>.text-dim .text-accent .mono</code></td><td>Grey text, accent text, the heading font</td></tr>
   <tr><td><code>.visually-hidden</code></td><td>Hidden on screen, read by screen readers</td></tr>
 </table>
-<h3>Listing, article, project, calendar</h3>
+<h3>Listing, article, project</h3>
 <table>
   <tr><th>Class</th><th>Use</th></tr>
   <tr><td><code>.listing .entry .entry-date .entry-body .entry-title .entry-summary .empty</code></td><td>Post rows, built by <code>site.js</code></td></tr>
@@ -260,11 +249,6 @@ tags: paper, hci
   <tr><td><code>.elsewhere .elsewhere-kind .elsewhere-title</code></td><td>Suggested link in a box</td></tr>
   <tr><td><code>.fullwidth</code></td><td>Span text and margin</td></tr>
   <tr><td><code>.spec</code>, <code>.hero</code></td><td>Project fact strip and lead image</td></tr>
-  <tr><td><code>.calendar-bar .calendar-controls .calendar-stats</code></td><td>Month title, buttons, totals</td></tr>
-  <tr><td><code>.calendar .weekday .day .day-count .event</code></td><td>Month view</td></tr>
-  <tr><td><code>.day--outside .day--off .day--today .day--selected</code></td><td>Day states</td></tr>
-  <tr><td><code>.heat-0</code> to <code>.heat-5</code></td><td>Busy-ness shading</td></tr>
-  <tr><td><code>.legend .legend-key .status .status--error .day-detail .calendar-foot</code></td><td>Key, messages, selected day, footnote</td></tr>
 </table>
 
 <h2>6. Colour and type</h2>
@@ -300,7 +284,6 @@ tags: paper, hci
   <tr><td><code>--sky</code> (accent)</td><td>#9cc9ec</td><td>#1f6c9f</td></tr>
   <tr><td><code>--green</code>, <code>--magenta</code></td><td>#98bf83, #b494b8</td><td>#4a7a30, #7d4f85</td></tr>
   <tr><td><code>--cyan</code>, <code>--red</code></td><td>#82bab2, #cc7f78</td><td>#2f7f74, #a8453d</td></tr>
-  <tr><td><code>--heat-1</code> to <code>--heat-4</code></td><td>dark blue ramp</td><td>parchment to blue ramp</td></tr>
 </table>
 
 <h2>7. Limits and troubleshooting</h2>

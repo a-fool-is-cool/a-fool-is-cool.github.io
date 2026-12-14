@@ -28,13 +28,13 @@ Time to answer how to design your “Medium”. The web-design part. You also wa
 
 **The inspiration, the analysis**  Attention payment on some arbitrary websites
 
-> Through our webpage, we just reverse the skeletal parts of a webpage. Core content is placed like ads. We reframe  **ads around the core content**  to  **core content as ads**. We decided to call this satirical idea of a webpage, **[The Depository of Attentions](https://malaydhamelia.github.io/depository_/attention.html)**.
+> Through our webpage, we just reverse the skeletal parts of a webpage. Core content is placed like ads. We reframe  **ads around the core content**  to  **core content as ads**. We decided to call this satirical idea of a webpage, **[The Depository of Attentions](https://a-fool-is-cool.github.io/depository_/attention.html)**.
 
-[This URL](https://malaydhamelia.github.io/depository_/attention.html) should take you to the landing page of "The D[R]eposiroty of Attentions".
+[This URL](https://a-fool-is-cool.github.io/depository_/attention.html) should take you to the landing page of "The D[R]eposiroty of Attentions".
 
 ## Contributions
 
-[Depository of Attention (link will take you to the web-art)](https://malaydhamelia.github.io/depository_/attention.html) uses art from different artists[^m7] as the content or “message” in the form of ads presented on a webpage.
+[Depository of Attention (link will take you to the web-art)](https://a-fool-is-cool.github.io/depository_/attention.html) uses art from different artists[^m7] as the content or “message” in the form of ads presented on a webpage.
 
 Artwork images are contributed by:
 

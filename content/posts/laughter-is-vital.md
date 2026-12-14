@@ -10,8 +10,6 @@ tags: article, bfm
 
 ---
 
-Analysis can be [viewed here](https://www.notion.so/malayd/For-Henri-Bergson-laughter-is-what-keeps-us-elastic-and-free-Emily-Herring-Aeon-Essays-ffbf4dfe8af24a0ab3bef5d441fccbc3)_
-
 In the 1970 sketch of Monty Python, Cleese the TV host asks an ill-tempered, rowdy lady a weird and challenging question. The dialogue as follows:
 
 > Cleese: What great opponent of Cartesian dualism resists the reduction of psychological phenomena to physical states?
