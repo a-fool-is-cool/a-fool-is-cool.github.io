@@ -1,7 +1,5 @@
 <!-- One thought per block, newest first. Separate thoughts with a line holding only three dashes. Put the date (YYYY-MM-DD) on the first line of each. -->
 
-2026-12-13
-
 ---
 2026-12-13
 
