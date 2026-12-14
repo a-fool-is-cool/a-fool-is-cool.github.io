@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>post</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/prefs.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-top">
+      <nav class="crumb" aria-label="Site">
+        <a href="index.html">home</a><span aria-hidden="true"> / </span><a class="tone-magenta" href="readings.html">readings</a>
+      </nav>
+    </header>
+    <!-- One template for every post: post.html?p=NAME shows content/posts/NAME.md -->
+    <main>
+      <article>
+        <header class="page-head">
+          <h1 class="page-title" data-meta="title">post</h1>
+          <p class="page-sub" data-meta="summary" hidden></p>
+          <p class="page-date"><time data-meta="date" hidden></time></p>
+          <div class="tags" data-tags></div>
+        </header>
+        <div class="prose" data-markdown="content/posts">
+          <p class="text-dim">Loading...</p>
+        </div>
+      </article>
+    </main>
+  </div>
+  <script src="assets/js/marked.min.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
