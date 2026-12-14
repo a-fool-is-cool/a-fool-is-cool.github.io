@@ -6,7 +6,14 @@
 2026-12-13
 
 How does one conceptualise Indian games? What makes a game Indian? 
+
 There are approaches to making games as J says which give rise to Euro aesthetics distinct from American games. 
+
+If gameplay (not the game) is a medium, then how does a gameplay become India? Perhaps where and how the games are played? 
+
+Of course, there is materiality in play which can be Indian. It is perhaps a good start, maybe Indian mechanics need to be imagined and thought about. 
+
+On that related note: what does it mean to have Indian mechanics? It should largely mean that a value system is driving design of mechanisms. 
 
 ---
 2026-12-13
@@ -38,7 +45,7 @@ The opposite of such games an entire genre of Euro games where thoughts are so s
 
 2026-12-13
 
-[Mihir](https://learningwala.in): (early) Education
+[Mihir](https://learningwala.in): (early) Education needs to focus on relationality. Establishing relations between two entities and the how of it. 
 
 ---
 
