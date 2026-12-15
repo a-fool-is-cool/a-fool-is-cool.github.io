@@ -1,7 +1,18 @@
 <!-- One thought per block, newest first. Separate thoughts with a line holding only three dashes. Put the date (YYYY-MM-DD) on the first line of each. -->
 
+
 ---
-2026-12-13
+2026-12-15
+
+Indian play forms in everyday life seems to need an appropriate articulation, a stance. It is not that simple. It does not exist really. Maybe an anthropological account is needed. How to describe the depth of the everyday play? Why does it matter? Why should one care about everyday play? Is it that deep? What thoughts are yet to be explored? Maybe materiality of play? Like when does the play break? Maybe a project needs to be spun around this. How to observe play in everydayness? 
+
+Some thoughts from today's workshop:
+1. Planting a question itself is a wonderful achievement. Maybe that needs to be thought out when designing a course. It is a legitimate goal in short courses. 
+2. That J and I got to think about play in everyday life. 
+3. Teaching how to view play in everyday life in a culture. 
+
+---
+2026-12-14
 
 How does one conceptualise Indian games? What makes a game Indian? 
 

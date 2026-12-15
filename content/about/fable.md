@@ -1,5 +1,6 @@
-Once there was an electrical engineer who made hardware. Then they wandered into interaction design and design research, and began wondering about the people on the other side of the machine.
+He is interested in being a _Bakhtinian Fool_ who is able to see uncommon in the common and the obvious. At times, he tries too hard, like making these different _about_ sections. He tries hard to read books, to get lost in between the lines, and look back into those pages which make him look into the foliage through the window. He enjoys reading phenomenology of everyday experiences: {Waiting|On Waiting by Harold Schweizer}, {Gardens|Gardens: An Essay on Human Condition by Robert Pogue Harrison}, {tiny corners and drawers of homes and places|The poetics of space}, and so forth. He used to consider foolery as the purest form of attention one can give to a thing, but he has lost track of it in the banality of bureaucracy and ambition. He swaps 'i' and 'e' in 'friends', 'niece, 'receive', and 'foreign'.
 
-One day they sat down at a table with a board on it and asked, "But what exactly is fun?"
-
-This took from 2019 to 2024 at IIT Bombay. They now ask it at IIT Gandhinagar.
+<figure>
+<img src="assets/img/fool/rws-tarot-00-fool.jpg" alt="The Fool, card 0 of the Rider-Waite-Smith tarot: a young traveller with a small bag steps toward a cliff edge, a white dog at his heels." width="300">
+<figcaption><a href="https://en.wikipedia.org/wiki/The_Fool_%28tarot_card%29#/media/File:RWS_Tarot_00_Fool.jpg">The Fool</a>, Rider-Waite-Smith tarot, via Wikimedia Commons.</figcaption>
+</figure>
