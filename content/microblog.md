@@ -1,5 +1,9 @@
 <!-- One thought per block, newest first. Separate thoughts with a line holding only three dashes. Put the date (YYYY-MM-DD) on the first line of each. -->
 
+2026-12-16
+
+D: "aa to nang chhe" (He's a specimen!) 
+This attitude diffuses a the tensions created by a person's eccentricities. Such words (and hence, dispositions) have disappeared around me, making the relationships more definite. This language allowed people to work around people's eccentricities as only one aspect of that person; thus not making it a whole personality.  
 
 ---
 2026-12-15
