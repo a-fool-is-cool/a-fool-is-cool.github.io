@@ -7,7 +7,7 @@ Status: **done** = content now lives in ``; **next** = planned, not yet moved; *
 
 | # | Old location | New location | Status | Notes |
 |---|---|---|---|---|
-| 1 | `publications/index.html` | `content/work/publications.md` | **done** | Four papers, 2015-2019. |
+| 1 | `publications/index.html` | `content/play/publications.md` | **done** | Four papers, 2015-2019. |
 | 2 | `about/index.html` reading lists | `content/about/bookmarks.md` | **done** | Six bookmarks replace the samples. Authors for Lost Garden (Daniel Cook) and Ribbonfarm (Venkatesh Rao) were added by me; check them. |
 | 3 | `about/index.html` prose | none | **drop** | New `about/original.md` (faculty voice) kept as decided. |
 | 4 | `about/` margin notes (colophon, workspace) | none | **drop** | Left out as decided. `colophon/` and `workspace/` stay in the root. |

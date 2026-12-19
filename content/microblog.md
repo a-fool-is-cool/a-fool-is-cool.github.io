@@ -3,8 +3,17 @@
 ---
 2026-12-19
 
+Been thinking about how peaceful I was when I visited my alma mater from 7-8-9-10-11-12. I realised that to keep myself interested in me, I need to see technology as something that allows me to get in touch with `a reality`. It can be someone's reality created from honest intentions. A reality, not a simulacra which is mediated with strange intentions. 
+
+Second, following things help me enjoy myself, my work, and my life:
+1. Focus, radical focus. 
+2. Time cost. M'bai taught me that time equates to cost. You have to live your life in a measured way. 
+3. There has to be a rhythm in my life. A rhythm that I control. 
+---
+2026-12-19
+
 J shared a [podcast with C. Thi. Nguyen](https://www.youtube.com/watch?v=EUHntiG33Ug) speaking about his latest book _The Score: Who's Game Are You Playing_ some days back. Been listening to it on and off. Really enjoyed some thoughts that were created in my head while listening to it. 
-+ Games are not as valueable as the quality of Play they create. 
++ Games are not as valueable as the quality of Play they can create. 
 + Suits was largely Aristotelean, in the sense that he believed in the quality of actions in it. Suits added the _'voluntariness'_. 
 + Shallow optimising is not fun, find the right kind of fun. The problem is that people do not explore the option space of games and surrender whatever is marketed. Finding the right kind of fun is empowering, I might hear that podcast again. 
 

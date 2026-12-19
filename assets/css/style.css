@@ -201,7 +201,7 @@ a.cell:hover * { color: inherit; }
   padding: var(--rule);
 }
 /* Landing page. Wide screens: two rows of 9 columns, each tile as wide as its word is long
-   (about 5 + work 4, then μ 1 + readings 8). Phones: one column of four equal tiles. */
+   (about 5 + play 4, then μ 1 + readings 8). Phones: one column of four equal tiles. */
 @media (min-width: 641px) {
   .tiles--full { grid-template-columns: repeat(9, minmax(0, 1fr)); }
   .tiles--full a:nth-child(1) { grid-column: span 5; }

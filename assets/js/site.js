@@ -695,7 +695,7 @@
       })
     ]).then(function (found) {
       found.push(["teaching", "research group", "publications"].map(function (t) {
-        return { kind: "work", title: t, href: "work.html#" + t.replace(/ /g, "-") };
+        return { kind: "play", title: t, href: "play.html#" + t.replace(/ /g, "-") };
       }));
       groups = found.filter(function (g) { return g.length; });
       elsewhere();
