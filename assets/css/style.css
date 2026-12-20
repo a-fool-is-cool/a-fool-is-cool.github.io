@@ -288,7 +288,15 @@ a.cell:hover * { color: inherit; }
 .prose li { margin-bottom: 0.25rem; }
 .prose ul > li::marker { content: "- "; color: var(--accent); font-family: var(--font); }
 .prose ol > li::marker { color: var(--accent); }
-.prose blockquote { margin: var(--space-3) 0; padding: 0 0 0 var(--space-3); border-left: 3px solid var(--accent); color: var(--fg-dim); font-style: italic; }
+.prose blockquote, .thought blockquote { margin: var(--space-3) 0; padding: 0 0 0 var(--space-3); border-left: 3px solid var(--accent); color: var(--fg-dim); font-style: italic; }
+
+/* Callout: > [!note] Title. The word in brackets picks the colour; any other word keeps the accent. */
+.callout { margin: var(--space-3) 0; padding: var(--space-2) var(--space-3); border: var(--rule) solid var(--line); border-left: 4px solid var(--accent); background: var(--panel); font-style: normal; }
+.callout > :last-child { margin-bottom: 0; }
+.callout-title { margin: 0 0 var(--space-1); color: var(--accent); font-family: var(--font); font-size: var(--text-xs); font-weight: 700; text-transform: lowercase; }
+.callout--tip { --accent: var(--green); }
+.callout--important { --accent: var(--magenta); }
+.callout--warning, .callout--caution { --accent: var(--red); }
 .prose hr { border: 0; border-top: var(--rule) solid var(--line); margin: var(--space-4) 0; }
 .prose img { display: block; border: var(--rule) solid var(--line); }
 .prose figure { position: relative; margin: var(--space-3) 0; background: var(--bg); }

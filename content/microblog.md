@@ -1,5 +1,18 @@
 <!-- One thought per block, newest first. Separate thoughts with a line holding only three dashes. Put the date (YYYY-MM-DD) on the first line of each. -->
 
+
+
+---
+2026-12-20
+
+> [!tip] Dune / Litany Against Fear
+> "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration. I will face my fear. I will permit it to pass over me and through me. And when it has gone past I will turn the inner eye to see its path. Where the fear has gone there will be nothing. Only I will remain."
+
+---
+2026-12-19
+
+Now, we do not think if the visuals are CGI, VFX, or they're real. We have created a status quo where we already assume that it is affected, influenced, or created by technology. We know, and importantly accept that the visuals are computer generated, and we are/have to be okay with it. We are okay with the simulacra. We ask whether this is AI or not, we do not ask whether this is real or not. 
+
 ---
 2026-12-19
 

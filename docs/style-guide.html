@@ -123,6 +123,33 @@ tags: paper, hci
 </table>
 <p>To add a project field such as <code>client</code>, add its name to <code>data-spec="..."</code> in <code>project.html</code>.</p>
 
+<h3>Markdown quick reference</h3>
+<p>Ordinary Markdown (GitHub flavour), plus margin notes and tooltips, which come next. The page title comes from the header block, so start the text at <code>##</code>.</p>
+<table>
+  <tr><th>Write</th><th>You get</th></tr>
+  <tr><td><code>## Heading</code><br><code>### Smaller heading</code></td><td>Section and sub-section headings (shown in lowercase)</td></tr>
+  <tr><td><code>*italic*</code><br><code>**bold**</code><br><code>~~struck~~</code></td><td>Italic, bold, strikethrough</td></tr>
+  <tr><td><code>`code`</code></td><td>Inline code</td></tr>
+  <tr><td><code>[text](url)</code></td><td>Link. A page of this site is relative to the site folder, for example <code>[a post](post.html?p=my-post)</code>. A bare <code>https://...</code> address also becomes a link.</td></tr>
+  <tr><td><code>![alt text](images/a.jpg)</code></td><td>Image. The path is relative to the Markdown file. Always write the alt text.</td></tr>
+  <tr><td><code>- item</code><br><code>1. item</code></td><td>Bulleted list (dash marker) and numbered list. Indent an item under its parent to nest it.</td></tr>
+  <tr><td><code>&gt; quote</code></td><td>Block quote</td></tr>
+  <tr><td><code>&gt; [!note] Title</code><br><code>&gt; Text of the callout.</code></td><td>Callout box. The word in brackets sets the colour: <code>note</code> (blue, the default), <code>tip</code> (green), <code>important</code> (magenta), <code>warning</code> (red). Any other word works and is blue. The rest of that line is the title; with none, the word itself is shown. Works in posts, projects and the microblog.</td></tr>
+  <tr><td><code>---</code> on its own line, below the header block</td><td>Horizontal rule. In <code>microblog.md</code> it separates entries instead.</td></tr>
+  <tr><td>A blank line</td><td>New paragraph. End a line with two spaces for a line break inside a paragraph.</td></tr>
+  <tr><td><code>\*</code></td><td>A backslash before a symbol shows it as typed</td></tr>
+  <tr><td><code>&lt;figure&gt;...</code></td><td>Raw HTML is allowed, for captions and full-width images (see below)</td></tr>
+</table>
+<p>A code block is three backticks above and below; a table uses pipes and a dashed second line:</p>
+<pre><code>```
+code block
+```
+
+| Name | Year |
+| --- | --- |
+| First | 2020 |
+| Second | 2021 |</code></pre>
+
 <h3>Margin notes and endnotes</h3>
 <pre><code>A claim that needs a source.[^smith] An aside.[^~aside]
 
@@ -244,6 +271,7 @@ tags: paper, hci
   <tr><td><code>.sidenote .marginnote .note-ref .note-back .endnotes</code></td><td>Notes, built from Markdown. A <code>.marginnote</code> written by hand in HTML stays in the text on narrow screens.</td></tr>
   <tr><td><code>.details .detail-table .detail-lead .detail-name .detail-blurb .detail-when</code></td><td>Teaching and bookmarks tables with their blurb panel, built by <code>site.js</code></td></tr>
   <tr><td><code>.thoughts .thought</code></td><td>Microblog entries</td></tr>
+  <tr><td><code>.callout .callout-title .callout--tip</code></td><td>Callout box built from <code>&gt; [!type] Title</code>; the type is a modifier class (tip, important, warning, caution)</td></tr>
   <tr><td><code>[data-tip]</code>, <code>.tooltip</code></td><td>Tooltip trigger (dotted underline) and floating box</td></tr>
   <tr><td><code>.settings</code></td><td>Font settings form</td></tr>
   <tr><td><code>.elsewhere .elsewhere-kind .elsewhere-title</code></td><td>Suggested link in a box</td></tr>

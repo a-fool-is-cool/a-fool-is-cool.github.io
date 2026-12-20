@@ -169,9 +169,26 @@
     }
   };
 
-  // plain Markdown, with tooltips
+  // > [!note] Title  -> a callout box. Any word works as the type; the rest of that line is the title
+  // (the type is shown when there is none). A quote that does not start with [!word] stays a quote.
+  var calloutRenderer = {
+    renderer: {
+      blockquote: function (quote) {
+        if (typeof quote !== "string") return false;
+        var m = /^\s*<p>\[!([A-Za-z][\w-]*)\][ \t]*([^\n]*?)[ \t]*(?:\n|(?=<\/p>))/.exec(quote);
+        if (!m) return false;
+        var type = m[1].toLowerCase();
+        var rest = quote.slice(m[0].length);
+        rest = /^<\/p>/.test(rest) ? rest.replace(/^<\/p>\s*/, "") : "<p>" + rest;
+        return '<div class="callout callout--' + type + '" role="note"><p class="callout-title">' +
+          (m[2] || escapeHtml(type)) + "</p>" + rest + "</div>\n";
+      }
+    }
+  };
+
+  // plain Markdown, with tooltips and callouts
   function parseMarkdown(src) {
-    return new marked.Marked({ gfm: true }).use({ extensions: [tipExtension] }).parse(src);
+    return new marked.Marked({ gfm: true }).use({ extensions: [tipExtension] }).use(calloutRenderer).parse(src);
   }
 
   // "key: value" lines between two --- lines at the top of the file
@@ -241,6 +258,7 @@
         }
       }]
     });
+    md.use(calloutRenderer);
 
     var out = md.parse(parts.body);
     if (used.length) {
