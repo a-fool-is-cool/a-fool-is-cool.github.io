@@ -154,6 +154,7 @@ a.cell:hover * { color: inherit; }
 .page > main > article { flex: 1; display: flex; flex-direction: column; }
 .page .prose { flex: 1; width: 100%; }
 .page .prose.prose--lead { flex: 0 0 auto; }
+.page .prose.prose--lead + .prose.prose--lead { padding-top: 0; }
 
 .site-top { border-bottom: var(--rule) solid var(--line); }
 .site-footer {
@@ -193,24 +194,38 @@ a.cell:hover * { color: inherit; }
 .tiles svg { display: block; flex: 1; width: 100%; min-height: 0; fill: currentColor; }
 .tiles text { font-family: var(--font); font-size: 100px; font-weight: 800; }
 
+/* Landing page: a box that is always 2.66 : 1, as large as fits the window, centred on the black
+   ground. Two rows of 9 columns, each tile as wide as its word is long (about 5 + play 4, then
+   μ 1 + readings 8). Padding and gaps scale with the box, so it looks the same at any size. */
+.landing { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+.landing main { width: 100%; }
 .tiles--full {
-  --tile-pad: clamp(0.75rem, 2.5vmin, 2rem);
-  --tile-gap: clamp(0.5rem, 2vmin, 1.5rem);
-  height: 100vh;
-  height: 100dvh;
-  padding: var(--rule);
+  --box: min(100vw, calc(100dvh * 2.66));
+  --tile-pad: calc(var(--box) * 0.015);
+  --tile-gap: calc(var(--box) * 0.01);
+  width: var(--box);
+  aspect-ratio: 2.66 / 1;
+  margin: 0 auto;
+  padding: 0 var(--rule);   /* no room above or below, so the tiles' top and bottom outlines are clipped */
+  overflow: hidden;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
 }
-/* Landing page. Wide screens: two rows of 9 columns, each tile as wide as its word is long
-   (about 5 + play 4, then μ 1 + readings 8). Phones: one column of four equal tiles. */
-@media (min-width: 641px) {
-  .tiles--full { grid-template-columns: repeat(9, minmax(0, 1fr)); }
-  .tiles--full a:nth-child(1) { grid-column: span 5; }
-  .tiles--full a:nth-child(2) { grid-column: span 4; }
-  .tiles--full a:nth-child(3) { grid-column: span 1; }
-  .tiles--full a:nth-child(4) { grid-column: span 8; }
-}
+.tiles--full a:nth-child(1) { grid-column: span 5; }
+.tiles--full a:nth-child(2) { grid-column: span 4; }
+.tiles--full a:nth-child(3) { grid-column: span 1; }
+.tiles--full a:nth-child(4) { grid-column: span 8; }
+/* Phones (640px and narrower): the full screen, one column of four equal tiles. */
 @media (max-width: 640px) {
-  .tiles--full { grid-template-columns: minmax(0, 1fr); }
+  .tiles--full {
+    --tile-pad: clamp(0.75rem, 2.5vmin, 2rem);
+    --tile-gap: clamp(0.5rem, 2vmin, 1.5rem);
+    width: 100%;
+    aspect-ratio: auto;
+    height: 100vh;
+    height: 100dvh;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tiles--full a:nth-child(n) { grid-column: auto; }
 }
 /* Posts and projects: small home / section line above the title. Section pages carry "home /" in the title itself. */
 .crumb { padding: var(--space-2) var(--space-3); font-family: var(--font); font-size: var(--text-m); font-weight: 700; text-transform: lowercase; color: var(--fg-dim); }
@@ -397,13 +412,8 @@ a.cell:hover * { color: inherit; }
 
 .hero { display: block; width: 100%; border-bottom: var(--rule) solid var(--line); }
 
-/* Tables with a blurb to the right (teaching, bookmarks) ---------------- */
+/* Tables with a blurb to the right (bookmarks) ---------------- */
 .details { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
-/* teaching: a narrower table, with more room for the blurb beside it */
-@media (min-width: 701px) {
-  .details.courses { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
-  .courses .detail-lead { width: 7rem; white-space: normal; }
-}
 .detail-table { width: 100%; border-collapse: collapse; }
 .detail-table th, .detail-table td { border: var(--rule) solid var(--line); border-left: 0; padding: var(--space-1) var(--space-2); text-align: left; vertical-align: top; }
 .detail-table th { color: var(--accent); font-size: var(--text-s); text-transform: lowercase; }

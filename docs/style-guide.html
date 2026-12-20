@@ -57,7 +57,7 @@
 <h3>Publish a project</h3>
 <ol>
   <li>Create <code>content/projects/my-project.md</code>.</li>
-  <li>Add an entry to <code>content/projects.json</code> so it appears in the projects tab on the play page.</li>
+  <li>Add an entry to <code>content/projects.json</code> so it appears in the project list on the play page.</li>
 </ol>
 <pre><code>{ "slug": "my-project", "title": "My project", "year": "2027", "summary": "One line." }</code></pre>
 <h3>Add to the microblog (μ)</h3>
@@ -78,13 +78,7 @@ A short blurb about why it is worth a look.</code></pre>
 <h3>Visitor font settings</h3>
 <p>The about website tab lets visitors choose a theme (dark or light), heading font, reading font, reading size and line spacing. Choices are saved in the visitor's browser (the theme is stored as <code>theme</code> in the same <code>site-prefs</code> entry) and apply on every page; "reset" restores the defaults. Options come from <code>content/fonts.json</code>: <code>heading</code> and <code>reading</code> are lists of fonts (name, fallback stack, and a Google Fonts address for fonts that must be downloaded), <code>presets</code> are named combinations, and <code>size</code> and <code>leading</code> give the slider range. Only <code>https://fonts.googleapis.com/</code> addresses are loaded. The default reading size is 13.1 pt, with notes 1 pt smaller; the slider runs from 10.1 to 18.1 pt.</p>
 <h3>Edit the play page</h3>
-<p>The files in <code>content/play/</code> are plain Markdown: <code>preamble.md</code> (your broad interest areas), <code>teaching.md</code> (see below), <code>research-group.md</code>, <code>publications.md</code> and <code>projects.md</code> (the text above the project list). Margin notes work in all of them except the course blurbs.</p>
-<p>In <code>teaching.md</code>, each semester has a <code>##</code> heading, each course a <code>###</code> heading, and the text below it is the blurb. Rows appear in the order written.</p>
-<pre><code>## monsoon 2026
-
-### Course title
-
-About 300 words on the course.</code></pre>
+<p>The page is an intro and the project list. The files in <code>content/play/</code> are plain Markdown: <code>preamble.md</code> (your broad interest areas) and <code>projects.md</code> (the text above the project list). Margin notes work in both. The list itself comes from <code>content/projects.json</code> (see Publish a project).</p>
 
 <h2>2. Files</h2>
 <table>
@@ -93,7 +87,7 @@ About 300 words on the course.</code></pre>
   <tr><td><code>readings.html</code></td><td>All readings, filtered by game, paper or book</td></tr>
   <tr><td><code>mu.html</code></td><td>Microblog, read from <code>content/microblog.md</code></td></tr>
   <tr><td><code>about.html</code></td><td>Four tabs: about (random text, &quot;know more&quot;, link to elsewhere), about website (colophon and font settings), now, bookmarks</td></tr>
-  <tr><td><code>play.html</code></td><td>Preamble and five tabs</td></tr>
+  <tr><td><code>play.html</code></td><td>Intro text and the project list</td></tr>
   <tr><td><code>post.html</code></td><td>Template for every post</td></tr>
   <tr><td><code>project.html</code></td><td>Template for every project</td></tr>
   <tr><td><code>assets/css/style.css</code></td><td>All styling</td></tr>
@@ -194,7 +188,7 @@ code block
   &lt;a class="tone-sky" href="mu.html" data-label="microblog"&gt;μ&lt;/a&gt;
   ...
 &lt;/nav&gt;</code></pre>
-<p>On wide screens the landing tiles sit in two rows of nine columns, each as wide as its word is long: about (5) and play (4), then &mu; (1) and readings (8). On phones (640px and narrower) they stack in one column of equal tiles. Each word is stretched to fill its rectangle. Inner pages carry <code>home /</code> in their title instead. The column spans are in <code>assets/css/style.css</code>; change them if a title changes.</p>
+<p>The landing tiles sit in a box that is always 2.66 : 1, as large as fits the window and centred on the black ground. The box has two rows of nine columns, each tile as wide as its word is long: about (5) and play (4), then &mu; (1) and readings (8). On phones (640px and narrower) the box is dropped: the tiles fill the screen and stack in one column of equal tiles. Each word is stretched to fill its rectangle. Inner pages carry <code>home /</code> in their title instead. The column spans are in <code>assets/css/style.css</code>; change them if a title changes.</p>
 
 <h3>Readings</h3>
 <figure><img src="img/listing.png" alt="Readings with filter tags"><figcaption>Everything shows by default. One tag filters at a time; click it again to clear. Direct address: readings.html#game.</figcaption></figure>
@@ -203,28 +197,18 @@ code block
 &lt;/nav&gt;
 &lt;ul class="listing" data-listing="readings"&gt;&lt;/ul&gt;</code></pre>
 <h3>Play</h3>
-<figure><img src="img/play.png" alt="Play page with preamble and tabs"><figcaption>Each tab has its own address, for example play.html#teaching.</figcaption></figure>
+<figure><img src="img/play.png" alt="Play page with intro and project list"></figure>
 <pre><code>&lt;div class="prose prose--lead" data-include="content/play/preamble.md"&gt;&lt;/div&gt;
-&lt;nav class="tabs" data-tabs&gt;
-  &lt;a href="#teaching"&gt;teaching&lt;/a&gt; ...
-&lt;/nav&gt;
-&lt;section data-panel="teaching" hidden&gt;
-  &lt;div class="prose" data-include="content/play/teaching.md"&gt;&lt;/div&gt;
-&lt;/section&gt;</code></pre>
-<p>To add a tab, add a link, a matching <code>data-panel</code> section and a Markdown file. The projects tab uses <code>&lt;ul class="listing" data-projects&gt;</code>.</p>
+&lt;div class="prose prose--lead" data-include="content/play/projects.md"&gt;&lt;/div&gt;
+&lt;ul class="listing" data-projects&gt;&lt;/ul&gt;</code></pre>
 <h3>About</h3>
-<p>Tabs: <code>#about</code>, <code>#about-website</code>, <code>#now</code>, <code>#bookmarks</code>, built with the same <code>data-tabs</code> and <code>data-panel</code> pattern as the play page. Bookmarks use <code>&lt;div class="details" data-bookmarks="content/about/bookmarks.md"&gt;</code>, the font panel uses <code>&lt;div class="grid cols-2 settings" data-settings&gt;</code>, and now and the colophon use <code>data-include</code>.</p>
+<p>Tabs: <code>#about</code>, <code>#about-website</code>, <code>#now</code>, <code>#bookmarks</code>, built with the same <code>data-tabs</code> and <code>data-panel</code> pattern. Bookmarks use <code>&lt;div class="details" data-bookmarks="content/about/bookmarks.md"&gt;</code>, the font panel uses <code>&lt;div class="grid cols-2 settings" data-settings&gt;</code>, and now and the colophon use <code>data-include</code>.</p>
 <figure><img src="img/about.png" alt="About page"><figcaption>&quot;know more&quot; changes the text and the suggested link, never repeating the one showing.</figcaption></figure>
 <pre><code>&lt;div data-about="original,rulebook,manual,fable"&gt;&lt;/div&gt;
 &lt;button class="btn" type="button" data-know-more&gt;know more&lt;/button&gt;
 &lt;a class="elsewhere" data-elsewhere hidden&gt;&lt;/a&gt;</code></pre>
-<p>The suggested link is a project, a reading, or a play tab (teaching, research group, publications).</p>
+<p>The suggested link is a project, or a reading.</p>
 
-<h3>Teaching table</h3>
-<figure><img src="img/teaching.png" alt="Course table with blurb"><figcaption>The blurb opens to the right, or under the row on screens 700px and narrower.</figcaption></figure>
-<pre><code>&lt;div class="details" data-courses="content/play/teaching.md"&gt;&lt;/div&gt;
-&lt;script src="assets/js/marked.min.js"&gt;&lt;/script&gt;
-&lt;script src="assets/js/site.js"&gt;&lt;/script&gt;</code></pre>
 <p>A new listing category needs a copy of <code>readings.html</code> with a different <code>data-listing</code>, and the same word as <code>category</code> in posts.</p>
 <h3>Microblog</h3>
 <pre><code>&lt;h1 class="page-title" aria-label="microblog"&gt;μ&lt;/h1&gt;
@@ -269,7 +253,7 @@ code block
   <tr><td><code>.listing .entry .entry-date .entry-body .entry-title .entry-summary .empty</code></td><td>Post rows, built by <code>site.js</code></td></tr>
   <tr><td><code>.prose</code></td><td>Serif reading column with margin</td></tr>
   <tr><td><code>.sidenote .marginnote .note-ref .note-back .endnotes</code></td><td>Notes, built from Markdown. A <code>.marginnote</code> written by hand in HTML stays in the text on narrow screens.</td></tr>
-  <tr><td><code>.details .detail-table .detail-lead .detail-name .detail-blurb .detail-when</code></td><td>Teaching and bookmarks tables with their blurb panel, built by <code>site.js</code></td></tr>
+  <tr><td><code>.details .detail-table .detail-lead .detail-name .detail-blurb .detail-when</code></td><td>Bookmarks table with its blurb panel, built by <code>site.js</code></td></tr>
   <tr><td><code>.thoughts .thought</code></td><td>Microblog entries</td></tr>
   <tr><td><code>.callout .callout-title .callout--tip</code></td><td>Callout box built from <code>&gt; [!type] Title</code>; the type is a modifier class (tip, important, warning, caution)</td></tr>
   <tr><td><code>[data-tip]</code>, <code>.tooltip</code></td><td>Tooltip trigger (dotted underline) and floating box</td></tr>

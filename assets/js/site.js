@@ -3,7 +3,6 @@
    - [data-tip="text"]       tooltip on any element (Markdown: {word|text})
    - [data-tabs]             tab links that show the matching [data-panel]
    - [data-include="f.md"]   renders one Markdown file inside an ordinary page
-   - [data-courses="f.md"]   teaching table, a blurb per course
    - [data-bookmarks="f.md"] bookmarks table, a blurb per bookmark
    - [data-microblog="f.md"] short thoughts separated by --- lines
    - [data-settings]         font and size settings, read from content/fonts.json
@@ -496,22 +495,6 @@
     narrow.addEventListener("change", place);
   }
 
-  // "## semester", "### course title", then the blurb
-  function courses(root) {
-    load(root.getAttribute("data-courses")).then(function (src) {
-      var rows = [], semester = "", course = null;
-      src.replace(/<!--[\s\S]*?-->/g, "").split(/\r?\n/).forEach(function (line) {
-        var s = line.match(/^##\s+(.*)$/), c = line.match(/^###\s+(.*)$/);
-        if (c) {
-          course = { lead: semester, label: c[1].trim(), title: c[1].trim(), sub: semester, body: [] };
-          rows.push(course);
-        } else if (s) { semester = s[1].trim(); course = null; }
-        else if (course) course.body.push(line);
-      });
-      detailTable(root, ["semester", "course"], rows, "Select a course.");
-    }).catch(function (err) { fail(root, err); });
-  }
-
   // "### who | what | when | where", then the blurb
   function bookmarks(root) {
     load(root.getAttribute("data-bookmarks")).then(function (src) {
@@ -712,9 +695,6 @@
         return { kind: "reading", title: p.title, href: "post.html?p=" + encodeURIComponent(p.slug) };
       })
     ]).then(function (found) {
-      found.push(["teaching", "research group", "publications"].map(function (t) {
-        return { kind: "play", title: t, href: "play.html#" + t.replace(/ /g, "-") };
-      }));
       groups = found.filter(function (g) { return g.length; });
       elsewhere();
     });
@@ -799,7 +779,6 @@
   document.querySelectorAll("[data-tabs]").forEach(tabs);
   document.querySelectorAll("[data-about]").forEach(about);
   document.querySelectorAll("[data-include]").forEach(include);
-  document.querySelectorAll("[data-courses]").forEach(courses);
   document.querySelectorAll("[data-bookmarks]").forEach(bookmarks);
   document.querySelectorAll("[data-microblog]").forEach(microblog);
   document.querySelectorAll("[data-settings]").forEach(settings);
