@@ -35,6 +35,12 @@
   --cyan: #82bab2;
   --red: #cc7f78;
 
+  /* landing page tiles: about, play, μ, readings (sunset) */
+  --land-1: #ff6b6b;
+  --land-2: #ffb830;
+  --land-3: #ff8c42;
+  --land-4: #ff7aa8;
+
   --accent: var(--sky);
 
   --font: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
@@ -74,6 +80,10 @@
   --magenta: #7d4f85;
   --cyan: #2f7f74;
   --red: #a8453d;
+  --land-1: #c93b3b;
+  --land-2: #b87400;
+  --land-3: #c4570f;
+  --land-4: #c43c6f;
 }
 
 /* Colour helpers: set --accent on any element and its children follow it */
@@ -210,10 +220,10 @@ a.cell:hover * { color: inherit; }
   overflow: hidden;
   grid-template-columns: repeat(9, minmax(0, 1fr));
 }
-.tiles--full a:nth-child(1) { grid-column: span 5; }
-.tiles--full a:nth-child(2) { grid-column: span 4; }
-.tiles--full a:nth-child(3) { grid-column: span 1; }
-.tiles--full a:nth-child(4) { grid-column: span 8; }
+.tiles--full a:nth-child(1) { grid-column: span 5; --accent: var(--land-1); }
+.tiles--full a:nth-child(2) { grid-column: span 4; --accent: var(--land-2); }
+.tiles--full a:nth-child(3) { grid-column: span 1; --accent: var(--land-3); }
+.tiles--full a:nth-child(4) { grid-column: span 8; --accent: var(--land-4); }
 /* Phones (640px and narrower): the full screen, one column of four equal tiles. */
 @media (max-width: 640px) {
   .tiles--full {
