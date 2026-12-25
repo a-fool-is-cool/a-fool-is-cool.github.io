@@ -1,11 +1,24 @@
 <!-- One thought per block, newest first. Separate thoughts with a line holding only three dashes. Put the date (YYYY-MM-DD) on the first line of each. -->
 
+2026-12-25
+> [!tip] On ego death
+> What you seek is seeking you!
 
+फ़ना: "to die before one dies", where one submits to fate, to not having control. Resembling like ego death. An absolute annihilation of the human ego before God, whereby the self becomes an instrument of God's plan in the world. 
+Or, where the ego broken, and one finds great unity in the God, the creation, and self. 
+
+It is an annihiliation that is independent of annihiliation. 
+
+---
+2026-12-21
+
+> [!note] A Way of Looking
+> Respect All, Fear None
 
 ---
 2026-12-20
 
-> [!tip] Dune / Litany Against Fear
+> [!note] Dune / Litany Against Fear
 > "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration. I will face my fear. I will permit it to pass over me and through me. And when it has gone past I will turn the inner eye to see its path. Where the fear has gone there will be nothing. Only I will remain."
 
 ---
